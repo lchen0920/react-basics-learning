@@ -39,7 +39,7 @@ export default function App() {
   return (
     <main>
       <h1>Club Member List</h1>
-      <p>{members.length} members</p>
+      <p>Showing {visibleMembers.length} of {members.length} members</p>
       <label>
         Search members{" "}
         <input value={search} onChange={(event) => setSearch(event.target.value)} />
