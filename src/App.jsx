@@ -59,7 +59,7 @@ export default function App() {
           New member{" "}
           <input value={newName} onChange={(event) => setNewName(event.target.value)} />
         </label>
-        <button type="submit">Add member</button>
+        <button type="submit" disabled={!newName.trim()}>Add member</button>
       </form>
     </main>
   );
