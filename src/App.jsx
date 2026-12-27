@@ -22,7 +22,7 @@ export default function App() {
   const [newName, setNewName] = useState("");
 
   const visibleMembers = members.filter((member) =>
-    member.name.toLowerCase().includes(search.toLowerCase())
+    member.name.toLowerCase().includes(search.toLowerCase()) || member.role.toLowerCase().includes(search.toLowerCase())
   );
 
   function addMember(event) {
@@ -42,7 +42,7 @@ export default function App() {
       <p>Showing {visibleMembers.length} of {members.length} members</p>
       <label>
         Search members{" "}
-        <input value={search} onChange={(event) => setSearch(event.target.value)} />
+        <input placeholder="Search by name or role" value={search} onChange={(event) => setSearch(event.target.value)} />
       </label>
       {search && <button onClick={() => setSearch("")}>Clear search</button>}
       {visibleMembers.length === 0 ? (
