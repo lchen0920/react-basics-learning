@@ -45,6 +45,7 @@ export default function App() {
         <input placeholder="Search by name or role" value={search} onChange={(event) => setSearch(event.target.value)} />
       </label>
       {search && <button onClick={() => setSearch("")}>Clear search</button>}
+      <p>Try a name or a role.</p>
       {visibleMembers.length === 0 ? (
         <p>No members match your search.</p>
       ) : (
